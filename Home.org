@@ -20,7 +20,7 @@ run;
 * Import text file into sas dataset;
 * NOTE: You should have SAS Document Converte purchased;
 proc tgfilter out=paper(where=(text ne ''))
-   tgservice=(hostname="scnbix.apac.sas.com" port=54321)  
+   tgservice=(hostname="yourhost" port=1234)  
    srcdir="%sysfunc(getoption(work))"
    destdir="D:\sbjgay\tgfilter\ialp2016\txt"
    language="english"
